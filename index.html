@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Hello Baby 💖</title>
+<style>
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: white;
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    animation: fadeIn 2s ease-in-out;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    max-width: 600px;
+    animation: fadeIn 3s ease-in-out;
+}
+
+img {
+    width: 200px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    animation: float 4s ease-in-out infinite;
+}
+
+button {
+    padding: 15px 35px;
+    font-size: 18px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    background: white;
+    color: #ff4d6d;
+    font-weight: bold;
+    transition: 0.3s;
+    animation: fadeIn 4s ease-in-out;
+}
+
+button:hover {
+    background: #ff758f;
+    color: white;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+@keyframes float {
+    0% {transform: translateY(0);}
+    50% {transform: translateY(-15px);}
+    100% {transform: translateY(0);}
+}
+</style>
+</head>
+<body>
+
+
+<h1>Hello Baby, Happy Valentine’s Day 💌</h1>
+
+<p>
+I love you, and I appreciate all the moments and memories we share. 
+You are the one I’ve started everything with for the first time. 
+Every attempt we make to fix something between us only brings us closer and stronger. 
+I wish we stay together for a lifetime, growing, laughing, and loving each other more and more every day. 
+You make my world brighter, my heart fuller, and my life complete. 💖
+</p>
+
+<button onclick="goToIntro()">Start 🚀</button>
+
+<script>
+function goToIntro() {
+    window.location.href = 'intro.html'; 
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Let’s Discover My Man 💖</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ff758f, #ff4d6d);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: white;
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 32px;
+    margin-bottom: 40px;
+    max-width: 90vw;
+    white-space: normal;
+    word-break: break-word;
+    padding: 0 10px;
+    box-sizing: border-box;
+}
+
+.images-container {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.image-wrapper {
+    position: relative;
+}
+
+.image-wrapper img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 22px;
+    border: 3px solid white;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.25);
+}
+
+.overlay-text {
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(0,0,0,0.5);
+    padding: 6px 12px;
+    border-radius: 12px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.small-images {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.arrow {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.25);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 26px;
+    backdrop-filter: blur(6px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.08); }
+    100% { transform: scale(1); }
+}
+
+button {
+    margin-top: 40px;
+    padding: 15px 35px;
+    font-size: 18px;
+    border: none;
+    border-radius: 14px;
+    cursor: pointer;
+    background: white;
+    color: #ff4d6d;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ff9fb3;
+    color: white;
+}
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 24px;
+    }
+
+    .image-wrapper img {
+        width: 120px;
+        height: 120px;
+    }
+
+    .arrow {
+        width: 45px;
+        height: 45px;
+        font-size: 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<h1>Let’s discover my man ✨</h1>
+
+<div class="images-container">
+
+    <div class="image-wrapper">
+        <img src="child.jpeg">
+        <div class="overlay-text">From this baby boy</div>
+    </div>
+
+    <div class="arrow">➜</div>
+
+    <div class="small-images">
+        <div class="image-wrapper">
+            <img src="adult1.jpeg">
+            <div class="overlay-text">to this man</div>
+        </div>
+
+        <div class="image-wrapper">
+            <img src="adult2.jpeg">
+            <div class="overlay-text">who never</div>
+        </div>
+
+        <div class="image-wrapper">
+            <img src="adult3.jpeg">
+            <div class="overlay-text">gives up</div>
+        </div>
+    </div>
+
+</div>
+
+<button onclick="goToReview()">Continue to the Review myyy zozooo 🚀</button>
+
+<script>
+function goToReview() {
+    window.location.href = "review.html";
+}
+</script>
+
+</body>
+</html>
